@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+external/
+output/
+memmap/
+*.pt
+*.ordo
+*.xz
+*.zip
+/checkpoints/
+/ORDO-GS-weights/
+/data/
+.DS_Store

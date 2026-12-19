@@ -1,0 +1,7 @@
+dataset = "selfcap"
+scene = "bike1"
+base = "ftgspp"
+teacher = "gaussians.pt"
+data = "memmap"
+target_count = 90000
+output = "output"
