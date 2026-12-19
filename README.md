@@ -8,9 +8,9 @@ Simo Zhu, Hengyu Zhou, Hao Pan, Weikai Chen, Hui Zhang, Bin Wang
 
 [Quickstart](#quickstart) · [Diagnosis](#diagnosis) · [4DGS and Swift4D](transfer/README.md) · [Citation](#citation)
 
-[![Watch the Dance 1, Coffee Martini and Corgi 1 comparisons](assets/comparison-preview.jpg)](https://sim233.github.io/ORDO-GS/assets/readme-comparison.mp4)
 
-**[Watch the comparison video](https://sim233.github.io/ORDO-GS/assets/readme-comparison.mp4)** · Dance 1 → Coffee Martini → Corgi 1
+https://github.com/user-attachments/assets/c0a30d91-a6ba-4599-b41a-c0a3465cdc64
+
 
 Official implementation of ORDO-GS, a post-training compression framework that studies dynamic Gaussian redundancy through two questions:
 
