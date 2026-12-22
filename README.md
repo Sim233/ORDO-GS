@@ -2,7 +2,10 @@
 
 *Observability-Guided Rate–Distortion Optimization for Dynamic Gaussian Splatting Compression*
 
-**ICLR 2027** · [Project page](https://sim233.github.io/ORDO-GS/) · [Paper](docs/assets/paper.pdf) · [Pretrained models](https://github.com/Sim233/ORDO-GS/releases)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.32499-b31b1b.svg?style=flat-square)](https://arxiv.org/abs/2612.32499)
+[![Project Page](https://img.shields.io/badge/Project-Page-173c51.svg?style=flat-square)](https://sim233.github.io/ORDO-GS/)
+
+**ICLR 2027** · [arXiv](https://arxiv.org/abs/2612.32499) · [Project page](https://sim233.github.io/ORDO-GS/) · [Paper](docs/assets/paper.pdf) · [Pretrained models](https://github.com/Sim233/ORDO-GS/releases)
 
 Simo Zhu, Hengyu Zhou, Hao Pan, Weikai Chen, Hui Zhang, Bin Wang
 
@@ -188,6 +191,7 @@ The original ORDO-GS code is released under the [MIT License](LICENSE). Adapted 
   author    = {Zhu, Simo and Zhou, Hengyu and Pan, Hao and
                Chen, Weikai and Zhang, Hui and Wang, Bin},
   booktitle = {International Conference on Learning Representations},
-  year      = {2027}
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2612.32499}
 }
 ```
