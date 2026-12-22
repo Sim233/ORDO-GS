@@ -2,7 +2,7 @@
   'use strict';
   const config = window.ORDO_PAGE || {};
   document.querySelectorAll('[data-resource]').forEach(link => {
-    const url = config[link.dataset.resource];
+    const url = config[link.dataset.resource] || link.getAttribute('href');
     const showPending = link.dataset.showPending === 'true';
     link.hidden = !url && !showPending;
     if (url) {
